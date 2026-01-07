@@ -11,7 +11,7 @@ void main (){
         ChangeNotifierProvider(create: (_)=> AuthProvider())
       ],
       child: TaskManagerApp(),
-      //TaskManagerApp()
+   
 
       )
       );
